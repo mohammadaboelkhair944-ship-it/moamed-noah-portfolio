@@ -1,0 +1,347 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#080508">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23080508'/%3E%3Cpath fill='%23F7F2F5' d='M6 46 10 18h8l4 11 8-11h7l-4 28h-7l2-14-7 10h-3l-4-10-2 14z'/%3E%3Cpath fill='%23FF168A' d='M33 46 37 18h7l7 15 2-15h7l-4 28h-7l-7-15-2 15z'/%3E%3C/svg%3E">
+  <meta name="description" content="Portfolio of Moamed Noah — web developer, entrepreneur, and Left Back footballer based in Port Said, Egypt. Building clean digital products and creative brands.">
+  <title>Moamed Noah | Web Developer, Entrepreneur &amp; Left Back</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script>document.documentElement.classList.add('js')</script>
+  <script>
+    try {
+      if (!sessionStorage.getItem("mn-intro-seen") && !matchMedia("(prefers-reduced-motion: reduce)").matches) {
+        document.documentElement.classList.add("intro-pending");
+        sessionStorage.setItem("mn-intro-seen", "1");
+        setTimeout(() => {
+          document.documentElement.classList.remove("intro-pending");
+          document.body?.classList.remove("intro-playing");
+          document.querySelector(".brand-intro")?.remove();
+        }, 5200);
+      }
+    } catch (_) {}
+  </script>
+</head>
+<body>
+  <div class="brand-intro" aria-hidden="true">
+    <div class="intro-atmosphere"></div>
+    <div class="intro-lockup">
+      <div class="intro-name">
+        <span class="intro-word"><span style="--letter:0">M</span><span style="--letter:1">O</span><span style="--letter:2">A</span><span style="--letter:3">M</span><span style="--letter:4">E</span><span style="--letter:5">D</span></span>
+        <span class="intro-word intro-surname"><span style="--letter:6">N</span><span style="--letter:7">O</span><span style="--letter:8">A</span><span style="--letter:9">H</span></span>
+      </div>
+      <p class="intro-tagline">MORE THAN CODE. <em>A MINDSET.</em></p>
+      <span class="intro-sweep"></span>
+    </div>
+  </div>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="header">
+    <a href="#home" class="logo" aria-label="Moamed Noah, home"><svg class="logo-mark" viewBox="0 0 70 32" aria-hidden="true"><path fill="#F7F2F5" d="M0 32 5 0h10l5 14L30 0h9l-5 32h-9l2.500-17-8.500 12h-4L11 15 8.500 32z"/><path fill="#FF168A" d="M37 32 42 0h9l9 18 2.500-18H70l-5 32h-9l-9-18-2.500 18z"/></svg><span>MOAMED NOAH</span></a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav"><span></span><span></span><span></span><b class="sr">Menu</b></button>
+    <nav class="nav" id="nav" aria-label="Main"><a href="#home" data-nav="home">Home</a><a href="#about" data-nav="about">About</a><a href="#services" data-nav="services">Services</a><a href="#projects" data-nav="projects">Projects</a><a href="#football" data-nav="football">Football</a><a href="#gallery" data-nav="gallery">Gallery</a><a href="#journey" data-nav="journey">Journey</a><a href="#contact" data-nav="contact">Contact</a></nav>
+    <a href="#contact" class="btn btn-ghost header-cta">Let's Collaborate <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a>
+  </header>
+
+  <nav class="dots" aria-label="Sections"><a href="#home" data-nav="home"><i></i><span>Home</span></a><a href="#about" data-nav="about"><i></i><span>About</span></a><a href="#skills" data-nav="skills"><i></i><span>Skills</span></a><a href="#services" data-nav="services"><i></i><span>Services</span></a><a href="#projects" data-nav="projects"><i></i><span>Projects</span></a><a href="#beyond" data-nav="beyond"><i></i><span>Beyond Code</span></a><a href="#football" data-nav="football"><i></i><span>Football</span></a><a href="#gallery" data-nav="gallery"><i></i><span>Gallery</span></a><a href="#journey" data-nav="journey"><i></i><span>Journey</span></a><a href="#contact" data-nav="contact"><i></i><span>Contact</span></a></nav>
+
+  <main id="main">
+    <section class="hero" id="home">
+      <div class="smoke" aria-hidden="true"></div>
+      <div class="portrait">
+        <picture>
+          <source srcset="assets/hero-portrait.webp" type="image/webp">
+          <img src="assets/hero-portrait.png" alt="Portrait of Moamed Noah in a dark suit, framed by a pink neon ring" width="1312" height="1199" fetchpriority="high">
+        </picture>
+      </div>
+      <div class="hero-copy">
+        <p class="hello">Hello, I'm</p>
+        <h1 class="name display"><span>MOAMED</span><em>NOAH</em></h1>
+        <ul class="roles"><li>Web Developer</li><li>Entrepreneur</li><li>Footballer (Left Back)</li></ul>
+        <p class="slogan display">More than code.<em>A mindset.</em></p>
+        <p class="intro">I build responsive websites, digital products, and brand ideas — bringing the same discipline and focus from the pitch as a Left Back to every project I take on.</p>
+        <div class="actions">
+          <a href="#projects" class="btn btn-solid magnetic"><svg class="ico fill" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4l13 8-13 8z"/></svg>View My Work <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a>
+          <a href="#contact" class="btn btn-ghost magnetic"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 11.5a8.5 8.5 0 0 1-12.5 7.5L3 21l2-5.5A8.5 8.5 0 1 1 21 11.5z"/></svg>Let's Work Together</a>
+        </div>
+        <ul class="socials"><li><a href="#contact" data-social="instagram" aria-label="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r=".6" fill="currentColor"/></svg></a></li><li><a href="#contact" data-social="github" aria-label="GitHub"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" stroke="none" d="M12 2a10 10 0 0 0-3.2 19.5c.5.1.7-.2.7-.5v-1.7c-2.8.6-3.4-1.2-3.4-1.2-.4-1.2-1.1-1.5-1.1-1.5-.9-.6.1-.6.1-.6 1 .1 1.5 1 1.5 1 .9 1.6 2.4 1.1 2.9.9.1-.7.4-1.1.6-1.4-2.2-.3-4.6-1.1-4.6-5a3.9 3.9 0 0 1 1-2.7c-.1-.3-.4-1.3.1-2.7 0 0 .8-.3 2.7 1a9.400 9.400 0 0 1 5 0c1.900-1.300 2.700-1 2.700-1 .5 1.400.2 2.400.1 2.700a3.900 3.900 0 0 1 1 2.700c0 3.900-2.300 4.700-4.600 4.900.4.300.7.900.7 1.900V21c0 .3.2.6.7.5A10 10 0 0 0 12 2z"/></svg></a></li><li><a href="#contact" data-social="linkedin" aria-label="LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" stroke="none" d="M4 9h4v12H4zM6 3a2.3 2.3 0 1 1 0 4.6A2.3 2.3 0 0 1 6 3zm4.500 6h3.800v1.700c.6-1 1.900-2 3.800-2 3 0 3.900 1.900 3.900 4.800V21h-4v-6.600c0-1.500-.3-2.700-1.800-2.700-1.700 0-1.900 1.300-1.900 2.800V21h-3.800z"/></svg></a></li><li><a href="#contact" data-social="youtube" aria-label="YouTube"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="4" fill="currentColor" stroke="none"/><path d="M10 9l5 3-5 3z" fill="#080508" stroke="none"/></svg></a></li></ul>
+      </div>
+      <a href="#about" class="scroll-down">Scroll Down<svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 9l7 7 7-7"/></svg></a>
+    </section>
+
+    <section class="section about" id="about">
+      <svg class="edge" viewBox="0 0 1600 110" preserveAspectRatio="none" aria-hidden="true"><path d="M0 110 70 30Q92 2 140 2H1600"/></svg>
+      <div class="wrap about-grid">
+        <div class="about-photo reveal"><img src="assets/hero-portrait.webp" alt="" loading="lazy" width="1312" height="1199"></div>
+        <div>
+          <header class="sec-head reveal"><div class="rule" aria-hidden="true"><span>01</span><i></i></div><h2 class="display">About <em>Me</em></h2></header>
+          <p class="lead reveal">I'm Moamed Noah — a developer, entrepreneur, and Left Back based in Port Said, Egypt.</p>
+          <p class="body reveal">I focus on turning ideas into clean, practical digital products and brand concepts. My work combines web development, UI/UX, and business thinking. I also use AI-assisted development workflows to work more efficiently, review code, solve problems, and turn ideas into working solutions — while keeping quality and functionality at the center of every project.</p>
+          <p class="body reveal">Off the screen, football is a core part of who I am. Playing as a Left Back since childhood has taught me discipline, stamina, reading the game under pressure, and staying accountable to a team. I bring those exact habits into every project and collaboration.</p>
+          <ul class="pillars reveal" aria-label="Core identity pillars">
+            <li><span>Technology</span><strong>Web Dev &amp; Digital Products</strong></li>
+            <li><span>Entrepreneurship</span><strong>Branding &amp; Creative Ventures</strong></li>
+            <li><span>Football</span><strong>Left Back · CAPSI (2009)</strong></li>
+          </ul>
+          <a class="btn btn-ghost reveal" href="#services">See What I Offer <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="skills">
+      <div class="wrap">
+        <header class="sec-head reveal">
+          <div class="rule" aria-hidden="true"><span>02</span><i></i></div>
+          <h2 class="display">Skills &amp; <em>Strengths</em></h2>
+          <p class="sec-sub">The tools I build with — and the workflow behind how I deliver.</p>
+        </header>
+        <ul class="skills">
+          <li class="card skill reveal"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 6 2 12l6 6M16 6l6 6-6 6"/></svg><h3>HTML &amp; Accessibility</h3><p>Clean, semantic markup built for readability, SEO, and maintainable structure.</p></li>
+          <li class="card skill reveal"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 3 7 21M17 3l-2 18M4 8h17M3 16h17"/></svg><h3>CSS &amp; Responsive Design</h3><p>Modern layouts, typography, and subtle motion that stay sharp on desktop and mobile.</p></li>
+          <li class="card skill reveal"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 3c-4 0-1 8-5 9 4 1 1 9 5 9M16 3c4 0 1 8 5 9-4 1-1 9-5 9"/></svg><h3>JavaScript</h3><p>Interactive UI behavior, dynamic data loading, and clean front-end logic.</p></li>
+          <li class="card skill reveal"><svg viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v14c0 1.700 3.600 3 8 3s8-1.300 8-3V5M4 12c0 1.700 3.600 3 8 3s8-1.300 8-3"/></svg><h3>Firebase</h3><p>Practical backend setup for data storage, authentication, and fast static hosting.</p></li>
+          <li class="card skill reveal"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="M3 9h18M9 9v11"/></svg><h3>UI/UX Design</h3><p>User-focused interfaces that balance clarity, visual hierarchy, and brand character.</p></li>
+          <li class="card skill reveal"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l1.9 5.8L20 11l-6.1 2.2L12 19l-1.9-5.8L4 11l6.1-2.2z"/></svg><h3>AI-Assisted Workflows</h3><p>Using AI tools thoughtfully to save time, review code, debug faster, and improve productivity.</p></li>
+        </ul>
+        <div class="skills-extra reveal">
+          <span class="skills-extra-label">Fundamentals</span>
+          <ul class="tags">
+            <li>React — Familiar with fundamentals</li>
+            <li>Node.js — Familiar with fundamentals</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section panel" id="services">
+      <div class="wrap">
+        <header class="sec-head reveal">
+          <div class="rule" aria-hidden="true"><span>03</span><i></i></div>
+          <h2 class="display">My <em>Services</em></h2>
+          <p class="sec-sub">Focused, honest freelance services tailored to individuals, creators, and growing brands.</p>
+        </header>
+        <ul class="services">
+          <li class="card service reveal">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M8 20h8M12 18v2"/></svg>
+            <h3>Portfolio &amp; Landing Pages</h3>
+            <p>Custom, responsive websites built with clean HTML, CSS, and JavaScript — fast to load, easy to navigate, and tailored to your brand.</p>
+          </li>
+          <li class="card service reveal">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 17l6-6-6-6M12 19h8"/></svg>
+            <h3>Front-End &amp; UI Polish</h3>
+            <p>Turning designs or ideas into interactive interfaces, improving mobile responsiveness, debugging layout issues, and refining visual consistency.</p>
+          </li>
+          <li class="card service reveal">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 4.5v9L12 21l-8-4.5v-9z"/><path d="M12 12l8-4.5M12 12v9M12 12L4 7.5"/></svg>
+            <h3>Firebase Starter Apps &amp; MVPs</h3>
+            <p>Lightweight dynamic web apps and early-stage product prototypes powered by Firebase for hosting, authentication, and structured data.</p>
+          </li>
+          <li class="card service reveal">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a7 7 0 0 0-4 12.7V16h8v-1.3A7 7 0 0 0 12 2zM9 19h6M10 22h4"/></svg>
+            <h3>Brand Direction &amp; Concepts</h3>
+            <p>Helping early-stage ideas take shape with clear visual identity direction, content concepts, and structured web presentation.</p>
+          </li>
+        </ul>
+        <div class="sec-cta reveal">
+          <p class="body">Have a website, idea, or brand concept in mind?</p>
+          <a href="#contact" class="btn btn-ghost">Discuss Your Project <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="projects">
+      <div class="wrap">
+        <header class="sec-head reveal">
+          <div class="rule" aria-hidden="true"><span>04</span><i></i></div>
+          <h2 class="display">Selected <em>Projects</em></h2>
+          <p class="sec-sub">A transparent mix of work clearly labeled by stage — completed builds, active work in progress, and early concepts.</p>
+        </header>
+        <ul class="projects" id="project-list" aria-live="polite"></ul>
+        <noscript><p class="body">Turn on JavaScript to see the projects.</p></noscript>
+      </div>
+    </section>
+
+    <section class="section panel" id="beyond">
+      <div class="wrap">
+        <header class="sec-head reveal"><div class="rule" aria-hidden="true"><span>05</span><i></i></div><h2 class="display">Beyond <em>Code</em></h2></header>
+        <ul class="beyond">
+          <li class="reveal"><h3>Entrepreneurship</h3><p>Approaching projects with an owner's mindset — starting with a real problem and turning it into something practical.</p></li>
+          <li class="reveal"><h3>Brand &amp; Business Thinking</h3><p>Looking beyond the screen to ask who a product serves, how it communicates, and why people should care.</p></li>
+          <li class="reveal"><h3>Content Creation</h3><p>Turning ideas into clear, engaging stories that give digital projects and brands a distinct voice.</p></li>
+          <li class="reveal"><h3>Football &amp; Discipline</h3><p>Training, competing, and growing as a Left Back — building consistency, resilience, and team-first execution.</p></li>
+          <li class="reveal"><h3>Continuous Learning</h3><p>Exploring modern tools, design trends, and smarter workflows — staying curious and always improving.</p></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section football" id="football">
+      <div class="wrap">
+        <header class="sec-head reveal">
+          <div class="rule" aria-hidden="true"><span>06</span><i></i></div>
+          <h2 class="display">Football <em>Career</em></h2>
+          <p class="sec-sub">Football has been part of my life since age 5 — it's where I built the discipline, composure, and competitive mindset behind everything else I do.</p>
+        </header>
+        <div class="football-grid">
+          <aside class="card player-card reveal" aria-label="Player profile">
+            <div class="player-head">
+              <span class="player-pos display">LB</span>
+              <div>
+                <p class="player-kicker">Player Profile</p>
+                <h3>Left Back</h3>
+              </div>
+            </div>
+            <dl class="player-stats">
+              <div><dt>Age</dt><dd>16</dd></div>
+              <div><dt>Birth Year</dt><dd>2010</dd></div>
+              <div><dt>Current Team</dt><dd>CAPSI – 2009 Age Group</dd></div>
+              <div><dt>Previous Team</dt><dd>El Maaref</dd></div>
+              <div><dt>Position</dt><dd>Left Back (LB)</dd></div>
+              <div><dt>Preferred Foot</dt><dd>Left</dd></div>
+              <div><dt>Started Playing</dt><dd>Age 5</dd></div>
+            </dl>
+            <div class="strength-group">
+              <p class="strength-label">Main Strengths</p>
+              <ul class="strength-tags primary">
+                <li>Speed</li>
+                <li>Defensive Coverage</li>
+                <li>Attacking Movement</li>
+              </ul>
+            </div>
+            <div class="strength-group">
+              <p class="strength-label">Additional Strengths</p>
+              <ul class="strength-tags">
+                <li>1v1 Defending</li>
+                <li>Crossing</li>
+                <li>Physical Duels</li>
+                <li>Game Awareness</li>
+              </ul>
+            </div>
+          </aside>
+
+          <div class="football-story">
+            <p class="lead reveal">Playing as a Left Back demands balance — staying solid defensively, reading the pitch early, and joining the attack when space opens up.</p>
+            <p class="body reveal">Currently competing alongside older players in the 2009 age group at CAPSI, I focus on bringing pace, strong defensive coverage, and steady attacking movement into every training session and match.</p>
+            <ol class="mini-timeline">
+              <li class="reveal">
+                <span class="mini-tag">Age 5</span>
+                <h3>Started Playing</h3>
+                <p>Began my football journey early, building stamina, energy, and love for competing on the pitch.</p>
+              </li>
+              <li class="reveal">
+                <span class="mini-tag">Previous Team</span>
+                <h3>El Maaref</h3>
+                <p>Developed core team habits, match discipline, and defensive responsibility as a wide defender.</p>
+              </li>
+              <li class="reveal">
+                <span class="mini-tag">Current Team</span>
+                <h3>CAPSI – 2009 Age Group</h3>
+                <p>Playing as a Left Back alongside older players, continuing to sharpen 1v1 defending, crossing, physical duels, and game awareness.</p>
+              </li>
+            </ol>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section panel" id="gallery">
+      <div class="wrap">
+        <header class="sec-head reveal">
+          <div class="rule" aria-hidden="true"><span>07</span><i></i></div>
+          <h2 class="display">Match <em>Gallery</em></h2>
+          <p class="sec-sub">Real match photos, opponents, dates, venues, competitions, and personal highlights — updated through <code>data/matches.json</code> as fixtures are added.</p>
+        </header>
+        <div id="match-gallery" aria-live="polite"></div>
+        <noscript><p class="body">Turn on JavaScript to view the match gallery.</p></noscript>
+      </div>
+    </section>
+
+    <section class="section" id="journey">
+      <div class="wrap">
+        <header class="sec-head reveal">
+          <div class="rule" aria-hidden="true"><span>08</span><i></i></div>
+          <h2 class="display">My <em>Journey</em></h2>
+        </header>
+        <ol class="timeline">
+          <li class="reveal">
+            <div class="card">
+              <h3>The Beginning</h3>
+              <p>Built my foundation through two passions early on: curiosity about how digital products work and playing football starting at age 5.</p>
+            </div>
+          </li>
+          <li class="reveal">
+            <div class="card">
+              <h3>Learning &amp; Discipline</h3>
+              <p>Focused on HTML, CSS, JavaScript, Firebase, and UI/UX — while sharpening consistency and teamwork through El Maaref and playing as a Left Back.</p>
+            </div>
+          </li>
+          <li class="reveal">
+            <div class="card">
+              <h3>Turning Ideas Into Projects</h3>
+              <p>Moved from learning to building: completing a usable version of SafeClick (APK available), advancing MD Viral, and shaping concepts like LumiKids.</p>
+            </div>
+          </li>
+          <li class="reveal">
+            <div class="card">
+              <h3>The Next Chapter</h3>
+              <p>Growing across all three fronts: delivering reliable freelance web work, developing stronger digital ventures, and continuing to push my level with CAPSI.</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section panel" id="contact">
+      <div class="wrap contact-grid">
+        <div>
+          <header class="sec-head reveal"><div class="rule" aria-hidden="true"><span>09</span><i></i></div><h2 class="display">Let's <em>Collaborate</em></h2></header>
+          <p class="lead reveal">Looking for a clean website, front-end help, or a creative digital collaboration? Send a message and I'll reply as soon as I can.</p>
+          <p class="body reveal">Open to freelance web projects, brand collaborations, and football or media inquiries.</p>
+          <div class="contact-meta reveal">
+            <p class="body" id="email-line">Email: [add your email in js/config.js]</p>
+            <p class="body" id="location-line">Location: Port Said, Egypt</p>
+          </div>
+          <ul class="socials reveal"><li><a href="#contact" data-social="instagram" aria-label="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r=".6" fill="currentColor"/></svg></a></li><li><a href="#contact" data-social="github" aria-label="GitHub"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" stroke="none" d="M12 2a10 10 0 0 0-3.2 19.5c.5.1.7-.2.7-.5v-1.7c-2.8.6-3.4-1.2-3.4-1.2-.4-1.2-1.1-1.5-1.1-1.5-.9-.6.1-.6.1-.6 1 .1 1.5 1 1.5 1 .9 1.6 2.4 1.1 2.9.9.1-.7.4-1.1.6-1.4-2.2-.3-4.6-1.1-4.6-5a3.9 3.9 0 0 1 1-2.7c-.1-.3-.4-1.3.1-2.7 0 0 .8-.3 2.7 1a9.400 9.400 0 0 1 5 0c1.900-1.300 2.700-1 2.700-1 .5 1.400.2 2.400.1 2.700a3.900 3.900 0 0 1 1 2.700c0 3.900-2.300 4.700-4.600 4.900.4.300.7.900.7 1.900V21c0 .3.2.6.7.5A10 10 0 0 0 12 2z"/></svg></a></li><li><a href="#contact" data-social="linkedin" aria-label="LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" stroke="none" d="M4 9h4v12H4zM6 3a2.3 2.3 0 1 1 0 4.6A2.3 2.3 0 0 1 6 3zm4.500 6h3.800v1.700c.6-1 1.900-2 3.800-2 3 0 3.900 1.900 3.900 4.800V21h-4v-6.600c0-1.500-.3-2.700-1.800-2.700-1.700 0-1.900 1.300-1.900 2.800V21h-3.800z"/></svg></a></li><li><a href="#contact" data-social="youtube" aria-label="YouTube"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="4" fill="currentColor" stroke="none"/><path d="M10 9l5 3-5 3z" fill="#080508" stroke="none"/></svg></a></li></ul>
+        </div>
+        <form class="card form reveal" id="contact-form" novalidate>
+          <label>Your name<input name="name" autocomplete="name" placeholder="Your full name" required></label>
+          <label>Your email<input name="email" type="email" autocomplete="email" placeholder="you@example.com" required></label>
+          <label>WhatsApp / Phone number<input name="phone" type="tel" autocomplete="tel" placeholder="+20 10..." required></label>
+          <label>Project or inquiry details<textarea name="message" rows="5" placeholder="Tell me about your project, timeline, or idea..." required></textarea></label>
+          <button class="btn btn-solid magnetic" type="submit"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 11.5a8.5 8.5 0 0 1-12.5 7.5L3 21l2-5.5A8.5 8.5 0 1 1 21 11.5z"/></svg>Send via WhatsApp <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></button>
+          <p class="form-help">Opens WhatsApp with your message pre-filled — review and press send to finish.</p>
+          <p class="form-note" role="status"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer"><p>&copy; 2026 Moamed Noah — More than code. A mindset.</p><a href="#home">Back to top</a></footer>
+
+  <div class="lightbox" id="lightbox" hidden role="dialog" aria-modal="true" aria-label="Match photo viewer">
+    <div class="lightbox-panel">
+      <button type="button" class="lightbox-close" aria-label="Close viewer">&times;</button>
+      <div class="lightbox-stage">
+        <button type="button" class="lightbox-nav lightbox-prev" aria-label="Previous photo">&lsaquo;</button>
+        <img id="lightbox-img" src="" alt="">
+        <button type="button" class="lightbox-nav lightbox-next" aria-label="Next photo">&rsaquo;</button>
+      </div>
+      <div class="lightbox-meta">
+        <div class="lightbox-head">
+          <h3 id="lightbox-title"></h3>
+          <span id="lightbox-counter"></span>
+        </div>
+        <p id="lightbox-details"></p>
+        <p id="lightbox-highlight"></p>
+      </div>
+    </div>
+  </div>
+
+  <p class="toast" role="status"></p>
+  <script src="js/config.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>
+

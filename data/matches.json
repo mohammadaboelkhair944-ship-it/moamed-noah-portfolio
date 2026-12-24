@@ -1,0 +1,113 @@
+{
+    "matches":  [
+                    {
+                        "id":  "el-maaref-el-gomrok-2025-10-07",
+                        "team":  "El Maaref (المعارف)",
+                        "opponent":  "El Gomrok (الجمارك)",
+                        "date":  "2025-10-07",
+                        "competition":  "League",
+                        "position":  "Left Back (LB)",
+                        "highlight":  "Scored a goal",
+                        "photos":  [
+                                       {
+                                           "src":  "assets/matches/first_match_photos/1461.webp",
+                                           "alt":  "El Maaref versus El Gomrok match photo",
+                                           "caption":  "El Maaref vs. El Gomrok"
+                                       },
+                                       {
+                                           "src":  "assets/matches/first_match_photos/1478.webp",
+                                           "alt":  "El Maaref versus El Gomrok match photo",
+                                           "caption":  "El Maaref vs. El Gomrok"
+                                       }
+                                   ]
+                    },
+                    {
+                        "id":  "el-maaref-el-shark-2025-11-05",
+                        "team":  "El Maaref (المعارف)",
+                        "opponent":  "El Shark (الشرقي)",
+                        "date":  "2025-11-05",
+                        "competition":  "League",
+                        "position":  "Left Back (LB)",
+                        "result":  "2–1 win for El Maaref",
+                        "highlight":  "Delivered a strong attacking performance as El Maaref completed a second-half comeback to win 2–1.",
+                        "photos":  [
+                                       {
+                                           "src":  "assets/matches/second_match_photos/1604.webp",
+                                           "alt":  "El Maaref versus El Shark match photo",
+                                           "caption":  "El Maaref vs. El Shark"
+                                       },
+                                       {
+                                           "src":  "assets/matches/second_match_photos/1616.webp",
+                                           "alt":  "El Maaref versus El Shark match photo",
+                                           "caption":  "El Maaref vs. El Shark"
+                                       }
+                                   ]
+                    },
+                    {
+                        "id":  "el-maaref-el-marekh-club-2025-11-17",
+                        "team":  "El Maaref",
+                        "opponent":  "El Marekh Club",
+                        "date":  "2025-11-17",
+                        "competition":  "League",
+                        "position":  "Left Back (LB)",
+                        "result":  "1–1 Draw",
+                        "highlight":  "Scored the team\u0027s goal with a strong performance.",
+                        "photos":  [
+                                       {
+                                           "src":  "assets/matches/third_match_photos/1522.webp",
+                                           "alt":  "El Maaref versus El Marekh Club match photo",
+                                           "caption":  "El Maaref vs. El Marekh Club"
+                                       },
+                                       {
+                                           "src":  "assets/matches/third_match_photos/1541.webp",
+                                           "alt":  "El Maaref versus El Marekh Club match photo",
+                                           "caption":  "El Maaref vs. El Marekh Club"
+                                       }
+                                   ]
+                    },
+                    {
+                        "id":  "el-maaref-el-shark-club-friendly",
+                        "team":  "El Maaref",
+                        "opponent":  "El Shark Club",
+                        "date":  "",
+                        "competition":  "Friendly Match",
+                        "position":  "Left Back (LB)",
+                        "result":  "3–1 win for El Maaref",
+                        "highlight":  "Provided 2 assists.",
+                        "photos":  [
+                                       {
+                                           "src":  "assets/matches/fourth_match_photos/35279.webp",
+                                           "alt":  "El Maaref versus El Shark Club friendly match photo",
+                                           "caption":  "El Maaref vs. El Shark Club"
+                                       },
+                                       {
+                                           "src":  "assets/matches/fourth_match_photos/35281.webp",
+                                           "alt":  "El Maaref versus El Shark Club friendly match photo",
+                                           "caption":  "El Maaref vs. El Shark Club"
+                                       }
+                                   ]
+                    },
+                    {
+                        "id":  "el-maaref-port-fuad-2026-09-26",
+                        "team":  "El Maaref",
+                        "opponent":  "Port-Fuad",
+                        "date":  "2026-09-26",
+                        "competition":  "League",
+                        "position":  "Left Back (LB)",
+                        "result":  "Loss for El Maaref",
+                        "highlight":  "Delivered a strong individual performance.",
+                        "photos":  [
+                                       {
+                                           "src":  "assets/matches/fifth_match_photos/40124.webp",
+                                           "alt":  "El Maaref versus Port-Fuad match photo",
+                                           "caption":  "El Maaref vs. Port-Fuad"
+                                       },
+                                       {
+                                           "src":  "assets/matches/fifth_match_photos/40125.webp",
+                                           "alt":  "El Maaref versus Port-Fuad match photo",
+                                           "caption":  "El Maaref vs. Port-Fuad"
+                                       }
+                                   ]
+                    }
+                ]
+}

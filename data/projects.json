@@ -1,0 +1,101 @@
+﻿{
+    "projects":  [
+                     {
+                         "title":  "SafeClick",
+                         "category":  "Digital Safety · Mobile / Web Product",
+                         "description":  "A digital safety project focused on helping people stay safer online. Built into a completed, usable version with an APK file available.",
+                         "status":  "Completed",
+                         "tags":  [
+                                      "Digital Safety",
+                                      "Usable Build",
+                                      "APK Available"
+                                  ],
+                         "link":  "",
+                         "detailsUrl":  "safeclick.html",
+                         "screenshots":  [
+                                             {
+                                                 "src":  "assets/safeclick/screen-01.png",
+                                                 "alt":  "SafeClick Arabic home screen showing URL scanning",
+                                                 "caption":  "Arabic home and URL scanner"
+                                             },
+                                             {
+                                                 "src":  "assets/safeclick/screen-02.png",
+                                                 "alt":  "SafeClick Arabic URL result with low indicator score and safety advice",
+                                                 "caption":  "Arabic URL scan result and safety guidance"
+                                             },
+                                             {
+                                                 "src":  "assets/safeclick/screen-03.png",
+                                                 "alt":  "SafeClick English URL scanner with a sample Google address",
+                                                 "caption":  "English URL scanner"
+                                             },
+                                             {
+                                                 "src":  "assets/safeclick/screen-04.png",
+                                                 "alt":  "SafeClick English URL result with heuristic indicators and safety advice",
+                                                 "caption":  "English URL scan result and safety guidance"
+                                             },
+                                             {
+                                                 "src":  "assets/safeclick/screen-05.png",
+                                                 "alt":  "SafeClick Arabic URL scanner with a sample verification link",
+                                                 "caption":  "Arabic URL scanner with sample suspicious link"
+                                             },
+                                             {
+                                                 "src":  "assets/safeclick/screen-06.png",
+                                                 "alt":  "SafeClick Arabic URL result explaining suspicious link indicators",
+                                                 "caption":  "Arabic suspicious link scan result"
+                                             },
+                                             {
+                                                 "src":  "assets/safeclick/screen-07.png",
+                                                 "alt":  "SafeClick Arabic message scanner with a sample appointment message",
+                                                 "caption":  "Arabic message scanner"
+                                             },
+                                             {
+                                                 "src":  "assets/safeclick/screen-08.png",
+                                                 "alt":  "SafeClick Arabic message analysis result for the appointment example",
+                                                 "caption":  "Arabic message scan result"
+                                             },
+                                             {
+                                                 "src":  "assets/safeclick/screen-09.png",
+                                                 "alt":  "SafeClick English message scanner with a sample appointment message",
+                                                 "caption":  "English message scanner"
+                                             },
+                                             {
+                                                 "src":  "assets/safeclick/screen-10.png",
+                                                 "alt":  "SafeClick English message analysis result for the appointment example",
+                                                 "caption":  "English message scan result"
+                                             },
+                                             {
+                                                 "src":  "assets/safeclick/screen-11.png",
+                                                 "alt":  "SafeClick Arabic message scanner with a sample account warning",
+                                                 "caption":  "Arabic message scanner with sample warning"
+                                             }
+                                         ],
+                         "technologies":  [
+                                              "Android (APK)"
+                                          ],
+                         "apkUrl":  "assets/safeclick/app-debug.apk"
+                     },
+                     {
+                         "title":  "MD Viral",
+                         "category":  "Marketing \u0026 Branding",
+                         "description":  "A marketing and branding venture focused on building visual identity and digital presence. Currently in active development.",
+                         "status":  "In Progress",
+                         "tags":  [
+                                      "Marketing",
+                                      "Branding",
+                                      "Creative Direction"
+                                  ],
+                         "link":  ""
+                     },
+                     {
+                         "title":  "LumiKids",
+                         "category":  "Content Creation Concept",
+                         "description":  "An early-stage content creation concept currently in the ideation and planning phase.",
+                         "status":  "Concept",
+                         "tags":  [
+                                      "Content",
+                                      "Concept Development"
+                                  ],
+                         "link":  ""
+                     }
+                 ]
+}

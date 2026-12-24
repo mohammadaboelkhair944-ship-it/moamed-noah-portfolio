@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#080508">
+  <title>Match Details | Moamed Noah</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script>document.documentElement.classList.add('js')</script>
+</head>
+<body class="match-detail-page">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="header">
+    <a href="index.html#home" class="logo" aria-label="Moamed Noah, home"><svg class="logo-mark" viewBox="0 0 70 32" aria-hidden="true"><path fill="#F7F2F5" d="M0 32 5 0h10l5 14L30 0h9l-5 32h-9l2.500-17-8.500 12h-4L11 15 8.500 32z"/><path fill="#FF168A" d="M37 32 42 0h9l9 18 2.500-18H70l-5 32h-9l-9-18-2.500 18z"/></svg><span>MOAMED NOAH</span></a>
+    <a class="btn btn-ghost header-cta" href="index.html#match-gallery">Match Gallery</a>
+  </header>
+  <main id="main" class="section match-detail-section">
+    <div class="wrap">
+      <a class="btn btn-ghost match-back" href="index.html#match-gallery">← Back to Match Gallery</a>
+      <div id="match-detail" aria-live="polite"><p class="body">Loading match details…</p></div>
+    </div>
+  </main>
+  <footer class="footer"><p>&copy; 2026 Moamed Noah — More than code. A mindset.</p><a href="index.html#match-gallery">Match Gallery</a></footer>
+  <div class="lightbox" id="lightbox" hidden role="dialog" aria-modal="true" aria-label="Match photo viewer">
+    <div class="lightbox-panel">
+      <button type="button" class="lightbox-close" aria-label="Close viewer">&times;</button>
+      <div class="lightbox-stage"><button type="button" class="lightbox-nav lightbox-prev" aria-label="Previous photo">&lsaquo;</button><img id="lightbox-img" src="" alt=""><button type="button" class="lightbox-nav lightbox-next" aria-label="Next photo">&rsaquo;</button></div>
+      <div class="lightbox-meta"><div class="lightbox-head"><h3 id="lightbox-title"></h3><span id="lightbox-counter"></span></div><p id="lightbox-details"></p><p id="lightbox-highlight"></p></div>
+    </div>
+  </div>
+  <script src="js/match.js"></script>
+</body>
+</html>
